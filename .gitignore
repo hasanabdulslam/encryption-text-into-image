@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated output files
+output/
+encoded_output.png
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private / original compiled binaries not suitable for public GitHub
+*.exe
+*.pdb
+*.rar
+*.bak
+*.config
+*.manifest
+legacy_original/
+private/

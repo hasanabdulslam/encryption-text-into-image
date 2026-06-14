@@ -1,0 +1,22 @@
+Create a new GitHub repository named:
+
+encryption-text-into-image
+
+Then run these commands in Terminal:
+
+cd ~/Downloads
+unzip encryption-text-into-image-github-ready.zip
+cd encryption-text-into-image-github-ready
+rm -rf .git
+
+git init
+git add .
+git commit -m "Initial commit - Text Encryption into Image"
+git branch -M main
+git remote add origin https://github.com/hasanabdulslam/encryption-text-into-image.git
+printf "host=github.com\nprotocol=https\n\n" | git credential-osxkeychain erase
+git push -u origin main
+
+If GitHub says fetch first/rejected because the remote already has files, use:
+
+git push -u origin main --force-with-lease
